@@ -1,4 +1,5 @@
 # Non-Functional Requirements
+
 | ID | Requirement | Priority| Comment |
 |1| App should function fast and accurately | High | None |
 |2| App should be secure and safe for users | High | None |
