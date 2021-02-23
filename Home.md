@@ -4,3 +4,5 @@
 [Non-Functional Requirements Document](https://github.com/creyes45/grocery/wiki/Non-Functional-Requirements-Document)
 
 [Use-Case Diagram](https://github.com/creyes45/grocery/wiki/Use-Case-Diagram)
+
+[Improved Use-Case Diagram](https://github.com/creyes45/grocery/wiki/Improved-Use-Case-Diagram)
