@@ -17,4 +17,4 @@
 |14| A user should be able to submit suggestions to manager | Med | None |
 |15| A user should be able to verify their age | High | None |
 |16| A user should be able to alert clerk when to prepare order for pickup | High | None |
-|17| A user should be able to have the clerk take them their order when alerted | High | Include from item #14 |
+|17| A user should be able to have the clerk take them their order when alerted | High | Include from item #16 |
